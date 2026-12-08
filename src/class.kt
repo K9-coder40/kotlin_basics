@@ -27,5 +27,9 @@ fun main(){
         year = 2027
     )
     //calling the display_info()
-    println(car1.display_info())
+    car1.display_info()
+    car2.display_info()
+    //accessing properties
+    println()
+
 }

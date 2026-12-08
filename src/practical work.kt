@@ -23,8 +23,8 @@ fun main() {
         course = "Computer Science",
         gpa = 3.40
     )
-
-    println(student1.displayInfo())
-   println( student2.displayInfo())
+    //calling
+    student1.displayInfo()
+    student2.displayInfo()
 
 }
