@@ -1,6 +1,6 @@
 fun main(){
     print("Enter a number to display day of the week: ")
-    var num=readln().toIntOrNull() ?:0
+    var num=readln().toIntOrNull() ?:0//elvis operator
    when(num){
    1 -> println("Today is Monday")
    2 ->println("Today is Tuesday")
