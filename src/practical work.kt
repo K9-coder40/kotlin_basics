@@ -24,10 +24,7 @@ fun main() {
         gpa = 3.40
     )
 
-    student1.displayInfo()
-    student2.displayInfo()
+    println(student1.displayInfo())
+   println( student2.displayInfo())
 
-    // Modifying a mutable (`var`) property
-    student2.gpa = 3.55
-    student2.displayInfo()
 }
