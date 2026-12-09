@@ -20,10 +20,10 @@ fun main(){
 
     )
     val user2=User(
-        name = "Loreen",
+        ID=52528978,
+        name="Loreen",
         age=30,
-        email = "loreto@gmail.com",
-        ID=22401565
+        email="loreen@gmail.com",
     )
     print(user1)
     print(user2)
